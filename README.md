@@ -22,7 +22,7 @@ A local web app built with FastAPI and React lets anyone upload a photo or video
 
 ## Demo video
 
-▶ **[Watch the senior project test video](VIDEO_LINK)**
+▶ **[Watch the senior project test video](https://github.com/VALUESEAT/Automated-object-detection-for-historical-artifacts/releases/download/v1.0/senior_project_test_video.mp4)**
 
 ## The three collections
 
