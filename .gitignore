@@ -17,3 +17,10 @@ dist/
 __pycache__/
 .venv/
 .env
+
+# Photo tray: your own photos stay local (only the README is published)
+webapp/picker_photos/*/
+
+# Local backups
+*.bak*
+*_before_*
