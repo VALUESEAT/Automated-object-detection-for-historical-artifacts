@@ -23,4 +23,5 @@ webapp/picker_photos/*/
 
 # Local backups
 *.bak*
-*_before_*
+dist_before_*
+*.ipynb_before_*
